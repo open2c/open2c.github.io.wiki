@@ -1,1 +1,1 @@
-Welcome to the open2c.github.io wiki!
+Welcome to the Open2C wiki!
